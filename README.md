@@ -373,12 +373,17 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=shamodhas&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9&border_radius=16" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shamodhas&layout=compact&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9&border_radius=16" />
+<img height="170" src="https://streak-stats.demolab.com/?user=shamodhas&hide_border=true&background=0d1117&ring=38bdf8&fire=0ea5e9&currStreakLabel=38bdf8&sideLabels=c9d1d9&dates=94a3b8&currStreakNum=ffffff&sideNums=ffffff" />
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=shamodhas&hide_border=true&background=0d1117&ring=38bdf8&fire=0ea5e9&currStreakLabel=38bdf8&sideLabels=c9d1d9&dates=94a3b8&currStreakNum=ffffff&sideNums=ffffff" />
+<br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shamodhas&hide_border=true&area=true&bg_color=0d1117&color=38bdf8&line=0ea5e9&point=ffffff&area_color=0369a1&radius=16" />
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shamodhas&hide_border=true&area=true&bg_color=0d1117&color=38bdf8&line=0ea5e9&point=ffffff&area_color=0369a1&radius=16" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/PUBLIC%20HUBS-9%2B%20REPOSITORIES-21262d?style=for-the-badge&labelColor=0369a1" />
+<img src="https://img.shields.io/badge/OPEN%20SOURCE-MAVEN%20%26%20NPM-21262d?style=for-the-badge&labelColor=0369a1" />
+<img src="https://img.shields.io/badge/FOCUS-AI%20%C2%B7%20CLOUD%20%C2%B7%20FULL--STACK-21262d?style=for-the-badge&labelColor=0369a1" />
 
 </div>
 
