@@ -1,130 +1,254 @@
-<h1 align='center'> Hi there 👋 I'm Shamodha Sahan 👨‍💻</h1>
-<h3 align='center'>Senior AI & Software Engineer | Cloud Architect | Lecturer at IJSE</h3>
+<div align="center">
 
-<p align='center'>
-    Specialized in high-availability distributed systems, polyglot microservices, AI/ML integrations, and secure payment pipelines.
-</p>
-<p align='center'>
-    🌱 Architecting scalable enterprise SaaS platforms & building RAG engines.
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=800&size=56&duration=1800&pause=99999&color=8B5CF6&center=true&vCenter=true&repeat=false&width=720&height=95&lines=Shamodha%20Sahan" alt="Shamodha Sahan" />
 
-<!-- social -->
-<p align='center'>
-  <a href="https://shamodha.com">
-    <img src="https://img.shields.io/badge/Portfolio-shamodha.com-%23000000.svg?&style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
-    &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/shamodha-sahan/">
-    <img src="https://img.shields.io/badge/LinkedIn-Shamodha_Sahan-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-    &nbsp;&nbsp;
-  <a href="https://web.facebook.com/shamodha.shamabro.rathnamalala/">
-    <img src="https://img.shields.io/badge/Facebook-Shamodha-%234285F4.svg?&style=for-the-badge&logo=facebook&logoColor=white" />
-  </a>
-</p>
+<h3>🚀 Senior Engineer — AI &amp; Software &nbsp;|&nbsp; Associate Tech Lead &nbsp;|&nbsp; Lecturer</h3>
 
-<!-- random quote -->
-<div align='center'>
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical">
-</div>
+🎓 <b>Master of Science</b> in <b>Computer Science</b> <i>(Reading)</i> — University of Moratuwa<br/>
+🎓 <b>Bachelor of Science (Hons)</b> in <b>Computer Science</b> — University of Bolton, UK
 
-<!-- My workspace -->
-<div align='center'>
-  <h3>💻 My Workspace (2027)</h3>
-  <img src="https://img.shields.io/badge/Windows%2011-%230079d5.svg?style=for-the-badge&logo=Windows%2011&logoColor=white" />
-  <img src="https://img.shields.io/badge/Acer%20Aspire%2015-%23000000.svg?&style=for-the-badge&logo=acer&logoColor=white" />
-  <img src="https://img.shields.io/badge/Intel%20Core%20i5%2014th%20Gen-%230071C5.svg?&style=for-the-badge&logo=intel&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAM-32GB%20LPDDR5-%230071C5.svg?&style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/SSD-512GB%20NVMe-%2376B900.svg?&style=for-the-badge&logoColor=white" />
-  
-  <h4>📫 How to reach me: 
-    <a href='mailto:shamodha7@gmail.com'>shamodha7@gmail.com</a>
-  </h4>
-  <h4>💻 Mobile Ecosystem</h4>
-  <img src="https://img.shields.io/badge/Apple%20iPhone-%23000000.svg?style=for-the-badge&logo=apple&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dialog-EF3E42?style=for-the-badge&logoColor=white" />
-  <br/><br/>
-</div>
-
-<!-- status 1 -->
-<div align='center'>
-  <img src="https://github-readme-stats.vercel.app/api?username=shamodhas&show_icons=true&include_all_commits=true&theme=radical&hide_border=true" height="150">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shamodhas&theme=radical&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="150">
-</div>
-
-<!-- status 2 -->
-<div align='center'>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shamodhas&theme=radical&hide_border=true" height="180">
-  <img src="https://github-contributor-stats.vercel.app/api?username=shamodhas&limit=5&theme=radical&combine_all_yearly_contributions=true&hide_border=true" height="180">
-</div>
-
-<!-- i code with -->
-<div align='left'>
-  <h2>👩‍💻 Tech Stack & Architecture:</h2>
-  
-  <h3>Languages & Core</h3>
-  <img alt="Java" src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
-  <img alt="TypeScript" src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white">
-  <img alt="Go" src="https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white">
-  <img alt="JavaScript" src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E">
-
-  <h3>Backend, Microservices & Frameworks</h3>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/Spring_WebFlux-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring WebFlux">
-  <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi" alt="FastAPI">
-  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="NodeJS">
-  <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" alt="Express.js">
-  <img src="https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens" alt="JWT">
-
-  <h3>Frontend & Mobile</h3>
-  <img src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next JS">
-  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React">
-  <img src="https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React Native">
-  <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="TailwindCSS">
-  <img src="https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37" alt="Expo">
-
-  <h3>Cloud, DevOps & Infrastructure</h3>
-  <img src="https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" alt="GCP">
-  <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS">
-  <img src="https://img.shields.io/badge/Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white" alt="Azure">
-  <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes">
-  <img src="https://img.shields.io/badge/NGINX-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx">
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white" alt="Cloudflare">
-
-  <h3>Databases & AI/ML</h3>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white" alt="Redis">
-  <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
-  <img src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white" alt="TensorFlow">
-  <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white" alt="PyTorch">
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV">
-</div>
 <br/>
 
-<!-- IDEs & Tools -->
-<div>
-  <h2>🛠️ Architecture & IDEs:</h2>
-  <img alt="IntelliJ IDEA" src="https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white">
-  <img alt="Visual Studio Code" src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white">
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white" alt="Postman">
-  <img src="https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white" alt="Windows Terminal">
-  <img src="https://img.shields.io/badge/Git-E44C30?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions">
+<img src="https://img.shields.io/badge/AI%20Agents-4c1d95?style=for-the-badge" />
+<img src="https://img.shields.io/badge/System%20Design%20%26%20Architecture-4c1d95?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Cloud-4c1d95?style=for-the-badge" />
+<img src="https://img.shields.io/badge/ML-4c1d95?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Full--Stack-4c1d95?style=for-the-badge" />
+<img src="https://img.shields.io/badge/IoT-4c1d95?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Robotics-4c1d95?style=for-the-badge" />
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=620&lines=Building%20distributed%20systems%20that%20scale;Cloud-native%20%C2%B7%20Microservices%20%C2%B7%20Applied%20AI;Production%20RAG%20%26%20Agentic%20AI%20workflows;Secure%2C%20PCI%20DSS-compliant%20payment%20pipelines" />
+
+<br/>
+
+<a href="https://shamodha.com"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Portfolio-7c3aed?style=for-the-badge" /></a>
+<a href="https://www.linkedin.com/in/shamodha-sahan/"><img src="https://img.shields.io/badge/%F0%9F%92%BC%20LinkedIn-7c3aed?style=for-the-badge" /></a>
+<a href="mailto:shamodha7@gmail.com"><img src="https://img.shields.io/badge/%F0%9F%93%A7%20Email-7c3aed?style=for-the-badge" /></a>
+<a href="https://github.com/techfunlabs"><img src="https://img.shields.io/badge/%F0%9F%A7%AA%20Tech%20Fun%20Labs-7c3aed?style=for-the-badge" /></a>
+<a href="https://web.facebook.com/techfunlabs"><img src="https://img.shields.io/badge/%F0%9F%93%98%20Facebook-7c3aed?style=for-the-badge" /></a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/4%2B%20YRS-ENTERPRISE-1e1b4b?style=for-the-badge&labelColor=7c3aed" />
+<img src="https://img.shields.io/badge/8%2B%20YRS-FREELANCE-1e1b4b?style=for-the-badge&labelColor=7c3aed" />
+<img src="https://img.shields.io/badge/30%2B-PRODUCTION%20RELEASES-1e1b4b?style=for-the-badge&labelColor=7c3aed" />
+<img src="https://img.shields.io/badge/10K%2B-CONCURRENT%20USERS-1e1b4b?style=for-the-badge&labelColor=7c3aed" />
+<img src="https://img.shields.io/badge/99.99%25-UPTIME-1e1b4b?style=for-the-badge&labelColor=7c3aed" />
+<img src="https://img.shields.io/badge/%3C15%20MS-QUERY%20LATENCY-1e1b4b?style=for-the-badge&labelColor=7c3aed" />
+
 </div>
+
 <br/>
 
-<!-- OS & Apps (Simplified) -->
-<details>
-  <summary>💻 Operating Systems & Utilities</summary>
-  <br/>
-  <img src="https://img.shields.io/badge/Windows%2011-%230079d5.svg?style=for-the-badge&logo=Windows%2011&logoColor=white">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
-  <img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white">
-  <img src="https://img.shields.io/badge/Brave-FB542B?style=for-the-badge&logo=Brave&logoColor=white">
-  <img src="https://img.shields.io/badge/OBS_Studio-302E31?style=for-the-badge&logo=obs-studio&logoColor=white">
-</details>
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=1800&pause=99999&color=8B5CF6&center=true&vCenter=true&repeat=false&width=600&height=50&lines=About%20Me" alt="About Me" />
+</div>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/%F0%9F%92%BC%20ROLE-Senior%20Engineer%20%E2%80%94%20AI%20%26%20Software-4c1d95?style=for-the-badge&labelColor=0f0c29" /><br/>
+<img src="https://img.shields.io/badge/%F0%9F%A7%AD%20LEADING-Associate%20Tech%20Lead%20%C2%B7%20Team%20of%205%2B-3730a3?style=for-the-badge&labelColor=0f0c29" /><br/>
+<img src="https://img.shields.io/badge/%F0%9F%91%A8%E2%80%8D%F0%9F%8F%AB%20TEACHING-Lecturer%20%E2%80%94%20Software%20Engineering%20%26%20CS-0e7490?style=for-the-badge&labelColor=0f0c29" /><br/>
+<img src="https://img.shields.io/badge/%F0%9F%8E%AF%20FOCUS-Distributed%20Systems%20%C2%B7%20Cloud--Native%20%C2%B7%20Applied%20AI%20%C2%B7%20Secure%20Payments-4c1d95?style=for-the-badge&labelColor=0f0c29" /><br/>
+<img src="https://img.shields.io/badge/%F0%9F%8C%B1%20BUILDING-Enterprise%20SaaS%20%26%20RAG%20%2F%20Agentic%20AI%20Workflows-3730a3?style=for-the-badge&labelColor=0f0c29" /><br/>
+<img src="https://img.shields.io/badge/%F0%9F%93%8D%20BASED%20IN-Panadura%2C%20Sri%20Lanka-0e7490?style=for-the-badge&labelColor=0f0c29" />
+
+</div>
+
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=shamodhas&theme=radical&no-frame=false&no-bg=false&margin-w=4" height="150">
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=1800&pause=99999&color=8B5CF6&center=true&vCenter=true&repeat=false&width=600&height=50&lines=Tech%20Stack" alt="Tech Stack" />
+</div>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,go,ts,js,py,dart,c,cs,bash&theme=dark" /><br/>
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express,nestjs,fastapi,flask,django,prisma,graphql&theme=dark" /><br/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,angular,flutter,redux,tailwind,materialui,bootstrap,sass&theme=dark" /><br/>
+<img src="https://skillicons.dev/icons?i=gcp,aws,azure,docker,kubernetes,nginx,cloudflare,linux,githubactions&theme=dark" /><br/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,firebase,supabase,sqlite,jenkins,git&theme=dark" /><br/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,arduino,maven,gradle,postman,idea&theme=dark" /><br/>
+<br/>
+<img src="https://img.shields.io/badge/RAG-1e1b4b?style=flat-square" /> <img src="https://img.shields.io/badge/LangChain-1e1b4b?style=flat-square" /> <img src="https://img.shields.io/badge/Ollama-1e1b4b?style=flat-square" /> <img src="https://img.shields.io/badge/Groq%20API-1e1b4b?style=flat-square" /> <img src="https://img.shields.io/badge/LightGBM-1e1b4b?style=flat-square" /> <img src="https://img.shields.io/badge/Transformers%20%28TrOCR%29-1e1b4b?style=flat-square" /> <img src="https://img.shields.io/badge/MediaPipe-1e1b4b?style=flat-square" /> <img src="https://img.shields.io/badge/K3s-1e1b4b?style=flat-square" /> <img src="https://img.shields.io/badge/OpenStack-1e1b4b?style=flat-square" /> <img src="https://img.shields.io/badge/Spring%20WebFlux-1e1b4b?style=flat-square" /> <img src="https://img.shields.io/badge/Flyway-1e1b4b?style=flat-square" /> <img src="https://img.shields.io/badge/ESP32-1e1b4b?style=flat-square" /> <img src="https://img.shields.io/badge/NodeMCU-1e1b4b?style=flat-square" /> <img src="https://img.shields.io/badge/MQTT-1e1b4b?style=flat-square" />
+
+</div>
+
+<br/>
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=1800&pause=99999&color=8B5CF6&center=true&vCenter=true&repeat=false&width=600&height=50&lines=Journey" alt="Journey" />
+</div>
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<br/>
+<h1>🚀</h1>
+<img src="https://img.shields.io/badge/%E2%97%8F%20NOW-16a34a?style=flat-square" />
+<h4>Senior Engineer — AI &amp; Software</h4>
+<img src="https://img.shields.io/badge/Oct%202025%20%E2%80%93%20Present-312e81?style=flat-square" />
+<br/><br/>
+<sub>Associate Tech Lead · leading 5+ engineers · SaaS ERP on Kubernetes HA clusters at 99.99% uptime</sub>
+<br/><br/>
+</td>
+<td width="33%" align="center" valign="top">
+<br/>
+<h1>👨‍🏫</h1>
+<img src="https://img.shields.io/badge/%E2%97%8F%20NOW-16a34a?style=flat-square" />
+<h4>Lecturer — Software Engineering &amp; CS</h4>
+<img src="https://img.shields.io/badge/Sep%202024%20%E2%80%93%20Present-312e81?style=flat-square" />
+<br/><br/>
+<sub>Software Architecture &amp; Design Patterns · MERN · React Native · Cloud &amp; K3s labs</sub>
+<br/><br/>
+</td>
+<td width="33%" align="center" valign="top">
+<br/>
+<h1>💻</h1>
+<img src="https://img.shields.io/badge/%E2%97%8F%20NOW-16a34a?style=flat-square" />
+<h4>Freelance Software Engineer</h4>
+<img src="https://img.shields.io/badge/2020%20%E2%80%93%20Present-312e81?style=flat-square" />
+<br/><br/>
+<sub>30+ end-to-end systems for international &amp; local clients</sub>
+<br/><br/>
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<sub><b>THE PATH SO FAR</b></sub><br/><br/>
+
+<img src="https://img.shields.io/badge/2020-Freelance%20Engineer-374151?style=flat-square&labelColor=0f0c29" /> ➜ <img src="https://img.shields.io/badge/2022-Associate%20SE%20%C2%B7%20Full--Stack-374151?style=flat-square&labelColor=0f0c29" /> ➜ <img src="https://img.shields.io/badge/2024-Associate%20Software%20Engineer-4b5563?style=flat-square&labelColor=0f0c29" /> ➜ <img src="https://img.shields.io/badge/2024-Lecturer-6d28d9?style=flat-square&labelColor=0f0c29" /> ➜ <img src="https://img.shields.io/badge/2024-Software%20Engineer-4b5563?style=flat-square&labelColor=0f0c29" /> ➜ <img src="https://img.shields.io/badge/2025-Senior%20Engineer%20%C2%B7%20Tech%20Lead-16a34a?style=flat-square&labelColor=0f0c29" />
+
+</div>
+
+<br/>
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=1800&pause=99999&color=8B5CF6&center=true&vCenter=true&repeat=false&width=600&height=50&lines=Things%20I%27ve%20Built" alt="Things I've Built" />
+</div>
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<br/>
+<h1>🏥</h1>
+<img src="https://img.shields.io/badge/Research-7c3aed?style=for-the-badge" />
+<h3>AI-Powered Blockchain Smart Healthcare System</h3>
+<sub>Blockchain + machine learning for tamper-proof prescription &amp; medical record verification.</sub>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=py&theme=dark" height="34" />
+<br/><br/>
+<img src="https://img.shields.io/badge/Blockchain-161b22?style=flat-square" /> <img src="https://img.shields.io/badge/Smart%20Contracts-161b22?style=flat-square" /> <img src="https://img.shields.io/badge/Machine%20Learning-161b22?style=flat-square" /> <img src="https://img.shields.io/badge/Distributed%20Systems-161b22?style=flat-square" /> <img src="https://img.shields.io/badge/REST%20APIs-161b22?style=flat-square" />
+<br/><br/>
+</td>
+<td width="50%" align="center" valign="top">
+<br/>
+<h1>🧠</h1>
+<img src="https://img.shields.io/badge/Gen%20AI-0891b2?style=for-the-badge" />
+<h3>Production RAG Engine &amp; AI Document Assistant</h3>
+<sub>Context-aware QA over custom documentation using vector embeddings.</sub>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=py,fastapi&theme=dark" height="34" />
+<br/><br/>
+<img src="https://img.shields.io/badge/LangChain-161b22?style=flat-square" /> <img src="https://img.shields.io/badge/Groq%20API-161b22?style=flat-square" /> <img src="https://img.shields.io/badge/Ollama-161b22?style=flat-square" /> <img src="https://img.shields.io/badge/Vector%20Databases-161b22?style=flat-square" />
+<br/><br/>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<br/>
+<h1>👁️</h1>
+<img src="https://img.shields.io/badge/Computer%20Vision-db2777?style=for-the-badge" />
+<h3>TrOCR Vision Transformer Prescription Verification</h3>
+<sub>Fine-tuned transformer OCR for automated handwritten prescription verification.</sub>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn,fastapi&theme=dark" height="34" />
+<br/><br/>
+<img src="https://img.shields.io/badge/Transformers-161b22?style=flat-square" />
+<br/><br/>
+</td>
+<td width="50%" align="center" valign="top">
+<br/>
+<h1>📡</h1>
+<img src="https://img.shields.io/badge/Monitoring-4f46e5?style=for-the-badge" />
+<h3>InfraPulse</h3>
+<sub>Real-time infrastructure monitoring with metric agents, WebSocket streaming &amp; a live dashboard.</sub>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,ts,react,redis,docker,gcp&theme=dark" height="34" />
+<br/><br/>
+<img src="https://img.shields.io/badge/WebSockets-161b22?style=flat-square" /> <img src="https://img.shields.io/badge/Cloud%20Run-161b22?style=flat-square" />
+<br/><br/>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<br/>
+<h1>📈</h1>
+<img src="https://img.shields.io/badge/ML%20%C2%B7%20Trading-0d9488?style=for-the-badge" />
+<h3>Signal Forge</h3>
+<sub>Cryptocurrency analytics engine on real-time ticker feeds with ML prediction models.</sub>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=py,fastapi,nextjs,azure,heroku&theme=dark" height="34" />
+<br/><br/>
+<img src="https://img.shields.io/badge/LightGBM-161b22?style=flat-square" /> <img src="https://img.shields.io/badge/CCXT-161b22?style=flat-square" /> <img src="https://img.shields.io/badge/WebSockets-161b22?style=flat-square" />
+<br/><br/>
+</td>
+<td width="50%" align="center" valign="top">
+<br/>
+<h1>☸️</h1>
+<img src="https://img.shields.io/badge/DevOps-2563eb?style=for-the-badge" />
+<h3>Spring Boot K3s CI/CD Pipelines</h3>
+<sub>Automated GitOps build &amp; deployment to lightweight Kubernetes clusters and VPS nodes.</sub>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=java,spring,docker,githubactions,nginx&theme=dark" height="34" />
+<br/><br/>
+<img src="https://img.shields.io/badge/K3s-161b22?style=flat-square" />
+<br/><br/>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center" valign="top">
+<br/>
+<h1>🔌</h1>
+<img src="https://img.shields.io/badge/IoT-c2410c?style=for-the-badge" />
+<h3>IoT Telemetry &amp; Hardware Integration API</h3>
+<sub>Asynchronous ingestion of real-time sensor streams from ESP / NodeMCU microcontrollers.</sub>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,docker&theme=dark" height="34" />
+<br/><br/>
+<img src="https://img.shields.io/badge/MQTT-161b22?style=flat-square" /> <img src="https://img.shields.io/badge/WebSockets-161b22?style=flat-square" />
+<br/><br/>
+</td>
+</tr>
+</table>
+
+<br/>
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=1800&pause=99999&color=8B5CF6&center=true&vCenter=true&repeat=false&width=600&height=50&lines=GitHub%20Activity" alt="GitHub Activity" />
+</div>
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=shamodhas&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0f0c29&title_color=a78bfa&icon_color=22d3ee&text_color=cbd5e1&border_radius=16" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shamodhas&layout=compact&hide_border=true&bg_color=0f0c29&title_color=a78bfa&text_color=cbd5e1&border_radius=16" />
+
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=shamodhas&hide_border=true&background=0f0c29&ring=a78bfa&fire=22d3ee&currStreakLabel=a78bfa&sideLabels=cbd5e1&dates=94a3b8&currStreakNum=ffffff&sideNums=ffffff" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shamodhas&hide_border=true&area=true&bg_color=0f0c29&color=a78bfa&line=22d3ee&point=ffffff&area_color=7c3aed&radius=16" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=1800&pause=99999&color=22D3EE&center=true&vCenter=true&repeat=false&width=600&height=45&lines=Let%27s%20build%20something%20great%20together" alt="Let's build something great together" />
+<br/><br/>
+<img src="https://komarev.com/ghpvc/?username=shamodhas&label=PROFILE+VIEWS&color=7c3aed&style=for-the-badge" />
+
+</div>
