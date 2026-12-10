@@ -135,6 +135,145 @@
 <tr>
 <td width="50%" align="center" valign="top">
 <br/>
+<h1>🏢</h1>
+<img src="https://img.shields.io/badge/Enterprise%20SaaS-0369a1?style=for-the-badge" />
+<h3><a href="https://github.com/shamodhas/timeflow-enterprise">TimeFlow Enterprise</a></h3>
+<sub>Multi-tenant HRM, geofenced attendance &amp; payroll ERP with API, Web &amp; Mobile suite.</sub>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=java,spring,nextjs,ts,flutter,postgres,docker&theme=dark" height="34" />
+<br/><br/>
+<img src="https://img.shields.io/badge/Multi--Tenant-21262d?style=flat-square" /> <img src="https://img.shields.io/badge/BYOD%20DB-21262d?style=flat-square" /> <img src="https://img.shields.io/badge/Geofencing-21262d?style=flat-square" />
+<br/><br/>
+<a href="https://github.com/shamodhas/timeflow-enterprise"><img src="https://img.shields.io/badge/View%20Repository%20%E2%86%97-0369a1?style=for-the-badge&labelColor=0d1117" /></a>
+<br/><br/>
+</td>
+<td width="50%" align="center" valign="top">
+<br/>
+<h1>🏥</h1>
+<img src="https://img.shields.io/badge/Research-0369a1?style=for-the-badge" />
+<h3><a href="https://github.com/shamodhas/ai-smart-healthcare-prescription-verification">AI-Powered Blockchain Smart Healthcare System</a></h3>
+<sub>Blockchain + machine learning for tamper-proof prescription &amp; medical record verification.</sub>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=py&theme=dark" height="34" />
+<br/><br/>
+<img src="https://img.shields.io/badge/Blockchain-21262d?style=flat-square" /> <img src="https://img.shields.io/badge/Smart%20Contracts-21262d?style=flat-square" /> <img src="https://img.shields.io/badge/Machine%20Learning-21262d?style=flat-square" /> <img src="https://img.shields.io/badge/REST%20APIs-21262d?style=flat-square" />
+<br/><br/>
+<a href="https://github.com/shamodhas/ai-smart-healthcare-prescription-verification"><img src="https://img.shields.io/badge/View%20Repository%20%E2%86%97-0369a1?style=for-the-badge&labelColor=0d1117" /></a>
+<br/><br/>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<br/>
+<h1>🧠</h1>
+<img src="https://img.shields.io/badge/Gen%20AI-0369a1?style=for-the-badge" />
+<h3><a href="https://github.com/shamodhas/rag-engine">Production RAG Engine &amp; AI Document Assistant</a></h3>
+<sub>Context-aware QA over custom documentation using vector embeddings &amp; FastAPI.</sub>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=py,fastapi,docker&theme=dark" height="34" />
+<br/><br/>
+<img src="https://img.shields.io/badge/LangChain-21262d?style=flat-square" /> <img src="https://img.shields.io/badge/Groq%20API-21262d?style=flat-square" /> <img src="https://img.shields.io/badge/Ollama-21262d?style=flat-square" /> <img src="https://img.shields.io/badge/Vector%20Databases-21262d?style=flat-square" />
+<br/><br/>
+<a href="https://github.com/shamodhas/rag-engine"><img src="https://img.shields.io/badge/View%20Repository%20%E2%86%97-0369a1?style=for-the-badge&labelColor=0d1117" /></a>
+<br/><br/>
+</td>
+<td width="50%" align="center" valign="top">
+<br/>
+<h1>👁️</h1>
+<img src="https://img.shields.io/badge/Computer%20Vision-0369a1?style=for-the-badge" />
+<h3><a href="https://github.com/shamodhas/trocr-handwriting-recognition">TrOCR Vision Transformer Prescription Verification</a></h3>
+<sub>Fine-tuned transformer OCR for automated handwritten prescription verification.</sub>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn,fastapi&theme=dark" height="34" />
+<br/><br/>
+<img src="https://img.shields.io/badge/Transformers-21262d?style=flat-square" /> <img src="https://img.shields.io/badge/Hugging%20Face-21262d?style=flat-square" />
+<br/><br/>
+<a href="https://github.com/shamodhas/trocr-handwriting-recognition"><img src="https://img.shields.io/badge/View%20Repository%20%E2%86%97-0369a1?style=for-the-badge&labelColor=0d1117" /></a>
+<br/><br/>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<br/>
+<h1>📡</h1>
+<img src="https://img.shields.io/badge/Monitoring-0369a1?style=for-the-badge" />
+<h3><a href="https://github.com/shamodhas/infrapulse">InfraPulse</a></h3>
+<sub>Real-time infrastructure monitoring with Python telemetry agents, TypeScript ingestion &amp; live dashboard.</sub>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=py,nodejs,ts,react,vite,docker&theme=dark" height="34" />
+<br/><br/>
+<img src="https://img.shields.io/badge/Telemetry%20Agent-21262d?style=flat-square" /> <img src="https://img.shields.io/badge/Observability-21262d?style=flat-square" />
+<br/><br/>
+<a href="https://github.com/shamodhas/infrapulse"><img src="https://img.shields.io/badge/View%20Repository%20%E2%86%97-0369a1?style=for-the-badge&labelColor=0d1117" /></a>
+<br/><br/>
+</td>
+<td width="50%" align="center" valign="top">
+<br/>
+<h1>📈</h1>
+<img src="https://img.shields.io/badge/ML%20%C2%B7%20Trading-0369a1?style=for-the-badge" />
+<h3><a href="https://github.com/shamodhas/signal-forge">Signal Forge</a></h3>
+<sub>Cryptocurrency analytics engine on real-time ticker feeds with LightGBM ML prediction models.</sub>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=py,fastapi,nextjs,ts,docker&theme=dark" height="34" />
+<br/><br/>
+<img src="https://img.shields.io/badge/LightGBM-21262d?style=flat-square" /> <img src="https://img.shields.io/badge/CCXT-21262d?style=flat-square" /> <img src="https://img.shields.io/badge/WebSockets-21262d?style=flat-square" />
+<br/><br/>
+<a href="https://github.com/shamodhas/signal-forge"><img src="https://img.shields.io/badge/View%20Repository%20%E2%86%97-0369a1?style=for-the-badge&labelColor=0d1117" /></a>
+<br/><br/>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<br/>
+<h1>☸️</h1>
+<img src="https://img.shields.io/badge/DevOps-0369a1?style=for-the-badge" />
+<h3><a href="https://github.com/shamodhas/k3s-cicd-app">Spring Boot K3s CI/CD Pipelines</a></h3>
+<sub>Automated GitOps build &amp; deployment to lightweight Kubernetes clusters and VPS nodes.</sub>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=java,spring,docker,githubactions,nginx&theme=dark" height="34" />
+<br/><br/>
+<img src="https://img.shields.io/badge/K3s-21262d?style=flat-square" /> <img src="https://img.shields.io/badge/GitOps-21262d?style=flat-square" />
+<br/><br/>
+<a href="https://github.com/shamodhas/k3s-cicd-app"><img src="https://img.shields.io/badge/View%20Repository%20%E2%86%97-0369a1?style=for-the-badge&labelColor=0d1117" /></a>
+<br/><br/>
+</td>
+<td width="50%" align="center" valign="top">
+<br/>
+<h1>🔌</h1>
+<img src="https://img.shields.io/badge/IoT-0369a1?style=for-the-badge" />
+<h3><a href="https://github.com/shamodhas/iot-backend">IoT Telemetry &amp; Hardware Integration API</a></h3>
+<sub>Containerized Spring Boot service for real-time sensor streams and connected hardware devices.</sub>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=java,spring,maven,docker,githubactions&theme=dark" height="34" />
+<br/><br/>
+<img src="https://img.shields.io/badge/MQTT-21262d?style=flat-square" /> <img src="https://img.shields.io/badge/Device%20Telemetry-21262d?style=flat-square" />
+<br/><br/>
+<a href="https://github.com/shamodhas/iot-backend"><img src="https://img.shields.io/badge/View%20Repository%20%E2%86%97-0369a1?style=for-the-badge&labelColor=0d1117" /></a>
+<br/><br/>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center" valign="top">
+<br/>
+<h1>🔐</h1>
+<img src="https://img.shields.io/badge/Open%20Source%20%C2%B7%20Maven%20Central-0369a1?style=for-the-badge" />
+<h3><a href="https://github.com/shamodhas/jwt-security-spring-boot-starter">JWT Security Spring Boot Starter</a></h3>
+<sub>Zero-boilerplate, production-ready stateless JWT authentication &amp; authorization auto-configuration library for Spring Boot.</sub>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=java,spring,maven,gradle,githubactions&theme=dark" height="34" />
+<br/><br/>
+<img src="https://img.shields.io/badge/Spring%20Security-21262d?style=flat-square" /> <img src="https://img.shields.io/badge/JWT-21262d?style=flat-square" /> <img src="https://img.shields.io/badge/Auto--Configuration-21262d?style=flat-square" />
+<br/><br/>
+<a href="https://github.com/shamodhas/jwt-security-spring-boot-starter"><img src="https://img.shields.io/badge/View%20Repository%20%E2%86%97-0369a1?style=for-the-badge&labelColor=0d1117" /></a>
+<br/><br/>
+</td>
+</tr>
+</table>
+
+<!-- <table>
+<tr>
+<td width="50%" align="center" valign="top">
+<br/>
 <h1>🏥</h1>
 <img src="https://img.shields.io/badge/Research-0369a1?style=for-the-badge" />
 <h3>AI-Powered Blockchain Smart Healthcare System</h3>
@@ -224,7 +363,7 @@
 <br/><br/>
 </td>
 </tr>
-</table>
+</table> -->
 
 <br/>
 
